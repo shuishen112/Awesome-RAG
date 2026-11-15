@@ -1,12 +1,12 @@
 # Awesome-RAG
-This is a repo to show the recent RAG approaches. There are several research line to RAGs. One is to finetuning the LLM to enhance the ability of LLM to use the external knowledge. For example, self-rag use some **reflection token** to teach LLM whether use the external knowledge or not.  DRAGIN is a dynamic RAG method to address the complex multi-step tasks. They develop an Real-time Information Needs Detection and Query Formulation based on Selfattention (QFS) methods. In the paper "Making Retrieval-Augmented Language Models Robust to Irrelevant Context", the author find that RALM are are now robust for the irrelevant documents, to address this, they train some examples to make models robust to irrelevant context and improve overall performance.
+This is a repo to show the recent RAG approaches. There are several research lines in RAG. One is to fine-tune the LLM to enhance the LLM's ability to use external knowledge. For example, Self-RAG uses a **reflection token** to teach the LLM whether to use external knowledge.  DRAGIN is a dynamic RAG method to address complex multi-step tasks. They develop a Real-time Information Needs Detection and Query Formulation based on self-attention (QFS) methods. In the paper "Making Retrieval-Augmented Language Models Robust to Irrelevant Context", the author find that RALM are are now robust to irrelevant documents; to address this, they train some examples to make models robust to irrelevant context and improve overall performance.
 
 
 ## Text-based RAG 
 
 ### Robust RAG
 
-Retreival augment generation (RAG) enhance the LLMs by retrived relevant documents from external knowledge base. However, the external knowledge is not always reliable. Recent research indicates that RAG systems are vulnerable to adversarial manipulation at both input and corpus level. Attack strategies can be broadly categorized into two types: input-level attacks and corpus-level attacks. At the same time, a variety of defense strategies have been proposed to enhance the robustness of RAG systems. RobustRAG introduces an isolate-then-aggregate framework. 
+Retrieval-augmented generation (RAG) enhances LLMs by retrieving relevant documents from an external knowledge base. However, the external knowledge is not always reliable. Recent research indicates that RAG systems are vulnerable to adversarial manipulation at both input and corpus level. Attack strategies can be broadly categorized into two types: input-level attacks and corpus-level attacks. At the same time, a variety of defense strategies have been proposed to enhance the robustness of RAG systems. RobustRAG introduces an isolate-then-aggregate framework. 
 
 
 | **Paper Title** | **Year** | **Conference/Journal** | **Code** |
@@ -28,7 +28,7 @@ Retreival augment generation (RAG) enhance the LLMs by retrived relevant documen
 | [ParamMute: Suppressing Knowledge-Critical FFNs for Faithful Retrieval-Augmented Generation](https://arxiv.org/abs/2502.15543) | 2025 | NeurIPS | [code](https://github.com/OpenBMB/ParamMute) |
 | [SPARK: Adaptive Parametric Knowledge Participation for Faithful Retrieval-Augmented Generation](https://arxiv.org/abs/2606.27786) | 2026 | Arxiv | [code](https://github.com/OpenBMB/SPARK) |
 
-#### attack the RAG system
+#### Attack the RAG system
 
 | **Paper Title** | **Year** | **Conference/Journal** | **Code** |
 | --------------- | :----: | :----: | :----: |
@@ -61,6 +61,10 @@ Retreival augment generation (RAG) enhance the LLMs by retrived relevant documen
 | [Retrieval augmented language model pre-training](http://proceedings.mlr.press/v119/guu20a/guu20a.pdf) | 2024 |  ICML | |
 | [LaSeR: Reinforcement Learning with Last-Token Self-Rewarding](https://www.arxiv.org/pdf/2510.14943) | 2025 |  Arxiv | [code](https://github.com/RUCBM/LaSeR)|
 
+## Efficient RAG
+| **Paper Title** | **Year** | **Conference/Journal** | **Code** |
+| --------------- | :----: | :----: | :----: |
+| [xRAG: Extreme Context Compression for Retrieval-augmented Generation with One Token](https://arxiv.org/pdf/2405.13792) | 2024 | NeurIPS | no Run|
 
 
 ## Parametric RAG
@@ -75,14 +79,13 @@ Retreival augment generation (RAG) enhance the LLMs by retrived relevant documen
 | [LoRA-Augmented Generation (LAG) for Knowledge-Intensive Language Tasks](https://arxiv.org/pdf/2507.05346) | 2025 |  Arxiv | |
 
 ## Benchmark
-|
 | **Paper Title** | **Year** | **Conference/Journal** | **Code** |
 | --------------- | :----: | :----: | :----: |
 | [LaRA: Benchmarking Retrieval-Augmented Generation and Long-Context LLMs - No Silver Bullet for LC or RAG Routing](https://arxiv.org/pdf/2502.09977) | 2025 |  ICML | [code](https://github.com/Alibaba-NLP/LaRA)|
 
 ## Application 
 
-### medical RAG
+### Medical RAG
 | **Paper Title** | **Year** | **Conference/Journal** | **Remark** |
 | --------------- | :----: | :----: | :----: |
 | [Improving Retrieval-Augmented Generation in Medicine with Iterative Follow-up Questions](https://arxiv.org/pdf/2408.00727) | 2024 |  Arxiv |
