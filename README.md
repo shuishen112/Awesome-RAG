@@ -65,6 +65,7 @@ Retrieval-augmented generation (RAG) enhances LLMs by retrieving relevant docume
 | **Paper Title** | **Year** | **Conference/Journal** | **Code** |
 | --------------- | :----: | :----: | :----: |
 | [xRAG: Extreme Context Compression for Retrieval-augmented Generation with One Token](https://arxiv.org/pdf/2405.13792) | 2024 | NeurIPS | no Run|
+| [Learning to Filter Context for Retrieval-Augmented Generation](https://arxiv.org/pdf/2311.08377) | 2023 | arxiv | no Run|
 
 
 ## Parametric RAG
